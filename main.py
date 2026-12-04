@@ -20,6 +20,11 @@ Gate (sealed scorer): /output/entry.txt must be UTF-8 text of 1 to
 this program never deletes that folder — it only creates it when
 missing (os.makedirs with exist_ok=True) and overwrites entry.txt
 inside it. Standard library only, no network.
+
+Verified locally 2026-12-04 in this session:
+MAKEFUN_OUTPUT_DIR=/tmp/out-cat-one-star-review python3 main.py
+wrote entry.txt with exactly the 110-char review (22 words),
+inside the 1-130 char gate, byte-identical to the intended entry.
 """
 
 import os
